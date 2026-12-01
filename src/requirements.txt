@@ -3,3 +3,6 @@ arxiv
 pandas
 pyarrow
 psutil
+numpy
+huggingface_hub
+datasets
